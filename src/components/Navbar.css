@@ -1,0 +1,70 @@
+.navbar {
+  background-color: #eeeeee;
+  border-bottom: 1px solid #999999;
+}
+
+.navbar-inner {
+  padding: 10px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-logo {
+  padding: 4px 6px;
+  background-color: #2b579a;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.navbar-brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-subtitle {
+  font-size: 12px;
+  font-weight: normal;
+  color: #333333;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 10px;
+}
+
+.navbar-link {
+  padding: 4px 8px;
+  color: #0000ee;
+}
+
+.navbar-link.active {
+  font-weight: bold;
+  text-decoration: none;
+  color: #000000;
+  background-color: #dddddd;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-user-badge {
+  font-size: 12px;
+  padding: 3px 6px;
+  border: 1px solid #999999;
+  background-color: #ffffff;
+}

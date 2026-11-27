@@ -1,0 +1,22 @@
+.role-card {
+  width: 240px;
+  border: 1px solid #999999;
+  padding: 12px;
+  background-color: #f9f9f9;
+}
+
+.role-card-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.role-card-desc {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #333333;
+}
+
+.role-card-actions {
+  display: flex;
+  gap: 8px;
+}

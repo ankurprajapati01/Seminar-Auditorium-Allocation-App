@@ -1,0 +1,21 @@
+.footer {
+  background-color: #eeeeee;
+  border-top: 1px solid #999999;
+  margin-top: auto;
+}
+
+.footer-inner {
+  padding: 10px 14px;
+  text-align: center;
+  font-size: 12px;
+  color: #333333;
+}
+
+.footer-line {
+  margin: 2px 0;
+}
+
+.footer-meta {
+  margin: 4px 0 0;
+  font-size: 12px;
+}
